@@ -21,7 +21,7 @@ This project analyses advertising campaign performance using Excel, PostgreSQL, 
 | PostgreSQL | Data aggregation and campaign comparisons |
 | Python | Data quality checks and campaign analysis |
 | Power BI | Interactive reporting and visualisation |
-
+- `powerbi/` – Power BI dashboard, PDF export, DAX measures, methodology and dashboard screenshots.
 ## Project Structure
 
 - `excel/` – Excel workbook and analysis documentation.
