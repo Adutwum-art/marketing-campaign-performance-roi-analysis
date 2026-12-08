@@ -1,0 +1,13 @@
+# Power BI Dashboard
+
+This stage presents an interactive Power BI dashboard analysing advertising campaign performance.
+
+**Key areas:**
+- Overall campaign performance and KPIs
+- Audience and funnel analysis
+- Weekly campaign trends
+- Key findings and recommendations
+
+The dashboard uses DAX measures and Power Query for data preparation and modelling.
+
+See the Power BI report, methodology and DAX documentation for details.
