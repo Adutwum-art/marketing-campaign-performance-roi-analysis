@@ -1,62 +1,45 @@
-Power BI Dashboard – Marketing Campaign Performance & ROI
+Power BI Dashboard – Marketing Campaign Performance & ROI 
 
-About this stage
+## About this stage
 
 I used Microsoft Power BI to bring the findings from the earlier Excel, SQL and Python stages into an interactive dashboard.
 
 The dashboard allows users to explore advertising spend, recorded conversions, estimated weighted ROAS and cost per recorded conversion. It also provides views of campaign performance, audience segments, funnel stages and weekly trends.
 
-What I worked on
+## What I worked on
 
-Prepared and transformed the campaign dataset using Power Query.
+- Prepared and transformed the campaign dataset using Power Query.
+- Reviewed data types and prepared the data for analysis.
+- Created DAX measures to calculate total advertising spend, total recorded conversions, estimated weighted ROAS and cost per recorded conversion.
+- Designed KPI cards to present the main campaign performance metrics.
+- Built visualisations to compare campaign-level performance.
+- Analysed audience and funnel performance.
+- Examined weekly changes in advertising spend, recorded conversions and estimated weighted ROAS.
+- Presented key findings and recommendations in a dedicated dashboard page.
 
-Reviewed data types and prepared the data for analysis.
+## Dashboard pages
 
-Created DAX measures to calculate total advertising spend, total recorded conversions, estimated weighted ROAS and cost per recorded conversion.
+1. **Campaign Performance** – Presents the main KPIs and compares campaign-level cost per recorded conversion.
+2. **Audience & Funnel Analysis** – Examines estimated weighted ROAS across retargeting strategies, funnel stages and audience segments.
+3. **Campaign Trends** – Shows weekly advertising spend, recorded conversions and estimated weighted ROAS.
+4. **Insights & Recommendations** – Summarises the main observations and areas for further investigation.
 
-Designed KPI cards to present the main campaign performance metrics.
+## Key metrics
 
-Built visualisations to compare campaign-level performance.
+- Total advertising spend: 433,804.48
+- Total recorded conversions: 2,237
+- Estimated weighted ROAS: approximately 2.423
+- Cost per recorded conversion: approximately 193.92
 
-Analysed audience and funnel performance.
+## Files in this folder
 
-Examined weekly changes in advertising spend, recorded conversions and estimated weighted ROAS.
+- `Marketing_Campaign_Performance_ROI.pbix` – The interactive Power BI report.
+- `Marketing_Campaign_Performance_ROI.pdf` – PDF export of the dashboard.
+- `DAX_Measures.md` – Documentation of the DAX measures used in the report.
+- `Power_BI_Methodology.md` – Documentation of data preparation, modelling and dashboard methodology.
+- Dashboard screenshots – Static previews of the four dashboard pages.
 
-Presented key findings and recommendations in a dedicated dashboard page.
-
-Dashboard pages
-
-Campaign Performance – Presents the main KPIs and compares campaign-level cost per recorded conversion.
-
-Audience & Funnel Analysis – Examines estimated weighted ROAS across retargeting strategies, funnel stages and audience segments.
-
-Campaign Trends – Shows weekly advertising spend, recorded conversions and estimated weighted ROAS.
-
-Insights & Recommendations – Summarises the main observations and areas for further investigation.
-
-Key metrics
-
-Total advertising spend: 433,804.48
-
-Total recorded conversions: 2,237
-
-Estimated weighted ROAS: approximately 2.423
-
-Cost per recorded conversion: approximately 193.92
-
-Files in this folder
-
-Marketing_Campaign_Performance_ROI.pbix – The interactive Power BI report.
-
-Marketing_Campaign_Performance_ROI.pdf – PDF export of the dashboard.
-
-DAX_Measures.md – Documentation of the DAX measures used in the report.
-
-Power_BI_Methodology.md – Documentation of data preparation, modelling and dashboard methodology.
-
-Dashboard screenshots – Static previews of the four dashboard pages.
-
-A note on the analysis
+## A note on the analysis
 
 Estimated weighted ROAS is calculated by dividing the sum of advertising spend multiplied by the supplied ROAS values by total advertising spend. The dataset does not contain a separate verified revenue column, so this metric should not be treated as confirmed revenue or profit.
 
